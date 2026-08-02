@@ -1,1 +1,1 @@
-hello Git
+This is my second pratical
